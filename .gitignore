@@ -1,0 +1,13 @@
+# IDE configurations
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Build and outputs
+bin/
+out/
+*.class
+
+# Local data files
+comptes.txt
